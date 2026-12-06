@@ -6,7 +6,7 @@ window.SITE_CONFIG = {
   siteName: "NFLStreams",
   siteAccent: "Live",
   siteTagline: "NFLstreams, NFLbite & RedditNFL Live HD Streams",
-  discordUrl: "https://discord.gg/your-invite-code",
+  discordUrl: "https://discord.gg/zKuk7bXWFv",
   discordLabel: "Join Discord",
 
   apiUrl: "https://fmsports.universaltokenforall.st/api/schedule",
